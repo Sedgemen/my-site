@@ -1,0 +1,29 @@
+body {
+  background-color: #f1f5f9;
+}
+
+h1 {
+  color: #2563eb;
+  text-align: center;
+}
+
+h2 {
+  color: #15803d;
+}
+
+p {
+  font-size: 18px;
+}
+
+nav {
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+}
+
+.highlight {
+  color: red;
+  font-weight: bold;
+}
